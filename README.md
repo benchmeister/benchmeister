@@ -4,7 +4,7 @@
 
 <p align="center">
   <a href="#published-cves"><img width="32%" src="assets/cves.svg" alt="5 published CVEs"></a>
-  <a href="#more-github-advisories"><img width="32%" src="assets/ghsas.svg" alt="8 more GitHub advisories"></a>
+  <a href="#more-github-advisories"><img width="32%" src="assets/ghsas.svg" alt="11 more GitHub advisories"></a>
   <a href="https://www.linkedin.com/in/weifengchua/"><img width="32%" src="assets/linkedin.svg" alt="Connect on LinkedIn"></a>
 </p>
 
@@ -17,6 +17,10 @@
   <img src="assets/GCFA.svg" width="127" alt="GIAC GCFA">
   <img src="assets/BSCP.svg" width="174" alt="PortSwigger BSCP">
   <img src="assets/CPSA.svg" width="139" alt="CREST CPSA">
+</p>
+
+<p align="center">
+  <img width="92%" src="assets/terminal.svg" alt="Terminal summary for benchmeister. 16 public findings across 12 projects, including 5 CVEs and 11 additional GHSAs.">
 </p>
 
 ## Published CVEs
@@ -32,10 +36,13 @@
 ## More GitHub advisories
 
 <details>
-<summary><strong>View 8 additional findings</strong></summary>
+<summary><strong>View 11 additional findings</strong></summary>
 
 | Public record | Project & impact |
 | :--- | :--- |
+| [GHSA-64hq-pv86-x9vj](https://github.com/ErugoOSS/Erugo/security/advisories/GHSA-64hq-pv86-x9vj)<br><sub>Finder · shared credit</sub> | **Erugo**<br>New users could bypass email verification during registration. |
+| [GHSA-mc89-m476-2cgx](https://github.com/ErugoOSS/Erugo/security/advisories/GHSA-mc89-m476-2cgx)<br><sub>Finder · shared credit</sub> | **Erugo**<br>Signed-in users, including reverse-share guests, could read system settings and the SMTP password. |
+| [GHSA-gp3h-2wx6-9ccw](https://github.com/wizarrrr/wizarr/security/advisories/GHSA-gp3h-2wx6-9ccw)<br><sub>Finder · shared credit</sub> | **Wizarr**<br>The password step for mixed Plex invitations accepted used or expired invitations. |
 | [GHSA-v3j3-6669-26hg](https://github.com/durable-workflow/workflow/security/advisories/GHSA-v3j3-6669-26hg) | **Durable Workflow**<br>Embedded webhooks could access workflow state outside their configured namespace. |
 | [GHSA-vq5w-97vx-4gj3](https://github.com/tx7do/go-wind-admin/security/advisories/GHSA-vq5w-97vx-4gj3) | **go-wind-admin**<br>Oversized requests could exhaust server memory without authentication. |
 | [GHSA-r3vr-qg8v-9255](https://github.com/danielbrendel/hortusfox-web/security/advisories/GHSA-r3vr-qg8v-9255) | **HortusFox**<br>Cloning a plant could expose local files through a crafted photo path. |
@@ -47,4 +54,8 @@
 
 </details>
 
-<!-- When adding a disclosure, update the counts in the navigation graphic, its alt text and the summary. Keep paired CVE and GHSA records on one row. -->
+<p align="center">
+  <img width="100%" src="assets/bay.svg" alt="A skyline of my GitHub activity from 30 Nov 2025 to 5 Dec 2026. Each column is one week. Each lit floor marks one day with contributions.">
+</p>
+
+<!-- Update the badge, terminal, alt text and summary when changing the findings. The skyline is a dated activity snapshot. -->
