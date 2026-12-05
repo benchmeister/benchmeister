@@ -25,32 +25,34 @@
 
 ## Published CVEs
 
-| Public record | Project & impact |
+<sub>CVSS v3.1 base scores, severity labels and CWE IDs in both tables come from the linked GitHub advisories.</sub>
+
+| Public record | Project, vulnerability & impact |
 | :--- | :--- |
-| **[CVE-2026-141307](https://nvd.nist.gov/vuln/detail/CVE-2026-141307)**<br>[GHSA-269m-hc43-wpqm](https://github.com/beenuar/AiSOC/security/advisories/GHSA-269m-hc43-wpqm) | **AiSOC**<br>Rule previews exposed another tenant’s detection rules. |
-| **[CVE-2026-140427](https://nvd.nist.gov/vuln/detail/CVE-2026-140427)**<br>[GHSA-jf6c-f6mj-wcp8](https://github.com/durable-workflow/workflow/security/advisories/GHSA-jf6c-f6mj-wcp8) | **Durable Workflow**<br>Callers could complete, fail or renew tasks leased to another worker. |
-| **[CVE-2026-136914](https://nvd.nist.gov/vuln/detail/CVE-2026-136914)**<br>[GHSA-2pm7-cp9g-6358](https://github.com/juggleim/im-server/security/advisories/GHSA-2pm7-cp9g-6358) | **JuggleIM**<br>Users could remove group members without permission. |
-| **[CVE-2026-136913](https://nvd.nist.gov/vuln/detail/CVE-2026-136913)**<br>[GHSA-9r33-m6cv-vvc8](https://github.com/juggleim/im-server/security/advisories/GHSA-9r33-m6cv-vvc8) | **JuggleIM**<br>Users could edit other people’s profiles. |
-| **[CVE-2026-135212](https://nvd.nist.gov/vuln/detail/CVE-2026-135212)**<br>[GHSA-mpxh-f6q6-6w8g](https://github.com/beenuar/AiSOC/security/advisories/GHSA-mpxh-f6q6-6w8g) | **AiSOC**<br>Users could read another tenant’s investigation by its run ID. |
+| **[CVE-2026-141307](https://nvd.nist.gov/vuln/detail/CVE-2026-141307)**<br>[GHSA-269m-hc43-wpqm](https://github.com/beenuar/AiSOC/security/advisories/GHSA-269m-hc43-wpqm) | **AiSOC**<br>Cross-tenant authorization bypass (IDOR)<br>**CVSS 6.5 · Moderate** &nbsp; <sub>CWE-639</sub><br>Rule previews exposed another tenant’s detection rules. |
+| **[CVE-2026-140427](https://nvd.nist.gov/vuln/detail/CVE-2026-140427)**<br>[GHSA-jf6c-f6mj-wcp8](https://github.com/durable-workflow/workflow/security/advisories/GHSA-jf6c-f6mj-wcp8) | **Durable Workflow**<br>Missing task ownership check<br>**CVSS 7.1 · High** &nbsp; <sub>CWE-639</sub><br>Callers could complete, fail or renew tasks leased to another worker. |
+| **[CVE-2026-136914](https://nvd.nist.gov/vuln/detail/CVE-2026-136914)**<br>[GHSA-2pm7-cp9g-6358](https://github.com/juggleim/im-server/security/advisories/GHSA-2pm7-cp9g-6358) | **JuggleIM**<br>Missing group authorization<br>**CVSS 6.5 · Moderate** &nbsp; <sub>CWE-862</sub><br>Users could remove group members without permission. |
+| **[CVE-2026-136913](https://nvd.nist.gov/vuln/detail/CVE-2026-136913)**<br>[GHSA-9r33-m6cv-vvc8](https://github.com/juggleim/im-server/security/advisories/GHSA-9r33-m6cv-vvc8) | **JuggleIM**<br>Insecure direct object reference (IDOR)<br>**CVSS 7.1 · High** &nbsp; <sub>CWE-639</sub><br>Users could edit other people’s profiles. |
+| **[CVE-2026-135212](https://nvd.nist.gov/vuln/detail/CVE-2026-135212)**<br>[GHSA-mpxh-f6q6-6w8g](https://github.com/beenuar/AiSOC/security/advisories/GHSA-mpxh-f6q6-6w8g) | **AiSOC**<br>Cross-tenant authorization bypass (IDOR)<br>**CVSS 5.3 · Moderate** &nbsp; <sub>CWE-639</sub><br>Users could read another tenant’s investigation by its run ID. |
 
 ## More GitHub advisories
 
 <details>
 <summary><strong>View 11 additional findings</strong></summary>
 
-| Public record | Project & impact |
+| Public record | Project, vulnerability & impact |
 | :--- | :--- |
-| [GHSA-64hq-pv86-x9vj](https://github.com/ErugoOSS/Erugo/security/advisories/GHSA-64hq-pv86-x9vj)<br><sub>Finder · shared credit</sub> | **Erugo**<br>New users could bypass email verification during registration. |
-| [GHSA-mc89-m476-2cgx](https://github.com/ErugoOSS/Erugo/security/advisories/GHSA-mc89-m476-2cgx)<br><sub>Finder · shared credit</sub> | **Erugo**<br>Signed-in users, including reverse-share guests, could read system settings and the SMTP password. |
-| [GHSA-gp3h-2wx6-9ccw](https://github.com/wizarrrr/wizarr/security/advisories/GHSA-gp3h-2wx6-9ccw)<br><sub>Finder · shared credit</sub> | **Wizarr**<br>The password step for mixed Plex invitations accepted used or expired invitations. |
-| [GHSA-v3j3-6669-26hg](https://github.com/durable-workflow/workflow/security/advisories/GHSA-v3j3-6669-26hg) | **Durable Workflow**<br>Embedded webhooks could access workflow state outside their configured namespace. |
-| [GHSA-vq5w-97vx-4gj3](https://github.com/tx7do/go-wind-admin/security/advisories/GHSA-vq5w-97vx-4gj3) | **go-wind-admin**<br>Oversized requests could exhaust server memory without authentication. |
-| [GHSA-r3vr-qg8v-9255](https://github.com/danielbrendel/hortusfox-web/security/advisories/GHSA-r3vr-qg8v-9255) | **HortusFox**<br>Cloning a plant could expose local files through a crafted photo path. |
-| [GHSA-6h69-j26q-v29m](https://github.com/metadist/synaplan/security/advisories/GHSA-6h69-j26q-v29m) | **Synaplan**<br>Synaform’s URL attachment feature allowed server-side request forgery. |
-| [GHSA-98xv-pw56-x8xj](https://github.com/Paca-AI/paca/security/advisories/GHSA-98xv-pw56-x8xj) | **Paca**<br>Signed-in users could read global agent settings and system prompts. |
-| [GHSA-qf7w-x538-3669](https://github.com/Team-Commonly/commonly/security/advisories/GHSA-qf7w-x538-3669) | **Commonly**<br>Public activity exposed the names and IDs of other users’ private pods. |
-| [GHSA-xpx6-45gw-wpvj](https://github.com/markrai/scrumboy/security/advisories/GHSA-xpx6-45gw-wpvj) | **ScrumBoy**<br>Users of a temporary board could delete tags on another board. |
-| [GHSA-ccc7-vc5r-qp79](https://github.com/nilsteampassnet/TeamPass/security/advisories/GHSA-ccc7-vc5r-qp79) | **TeamPass**<br>Users could change password rotation settings on restricted items. Independently reported by Aditay Kumar and me. |
+| [GHSA-64hq-pv86-x9vj](https://github.com/ErugoOSS/Erugo/security/advisories/GHSA-64hq-pv86-x9vj)<br><em>(No CVE listed)</em><br><sub>Finder · shared credit</sub> | **Erugo**<br>Email verification bypass<br>**CVSS 4.8 · Moderate** &nbsp; <sub>CWE-287</sub><br>New users could bypass email verification during registration. |
+| [GHSA-mc89-m476-2cgx](https://github.com/ErugoOSS/Erugo/security/advisories/GHSA-mc89-m476-2cgx)<br><em>(No CVE listed)</em><br><sub>Finder · shared credit</sub> | **Erugo**<br>Missing authorization and credential exposure<br>**CVSS 6.5 · Moderate** &nbsp; <sub>CWE-862 · CWE-522</sub><br>Signed-in users, including reverse-share guests, could read system settings and the SMTP password. |
+| [GHSA-gp3h-2wx6-9ccw](https://github.com/wizarrrr/wizarr/security/advisories/GHSA-gp3h-2wx6-9ccw)<br><em>(No CVE listed)</em><br><sub>Finder · shared credit</sub> | **Wizarr**<br>Invitation validation bypass<br>**CVSS 6.4 · Moderate** &nbsp; <sub>CWE-639 · CWE-841</sub><br>The password step for mixed Plex invitations accepted used or expired invitations. |
+| [GHSA-v3j3-6669-26hg](https://github.com/durable-workflow/workflow/security/advisories/GHSA-v3j3-6669-26hg)<br><em>(No CVE listed)</em> | **Durable Workflow**<br>Cross-namespace authorization bypass<br>**CVSS 9.6 · Critical** &nbsp; <sub>CWE-639</sub><br>Embedded webhooks could access workflow state outside their configured namespace. |
+| [GHSA-vq5w-97vx-4gj3](https://github.com/tx7do/go-wind-admin/security/advisories/GHSA-vq5w-97vx-4gj3)<br><em>(No CVE listed)</em> | **go-wind-admin**<br>Denial of service via memory exhaustion<br>**CVSS 7.5 · High**<br>Oversized requests could exhaust server memory without authentication. |
+| [GHSA-r3vr-qg8v-9255](https://github.com/danielbrendel/hortusfox-web/security/advisories/GHSA-r3vr-qg8v-9255)<br><em>(No CVE listed)</em> | **HortusFox**<br>Path traversal<br>**CVSS 6.5 · Moderate** &nbsp; <sub>CWE-22</sub><br>Cloning a plant could expose local files through a crafted photo path. |
+| [GHSA-6h69-j26q-v29m](https://github.com/metadist/synaplan/security/advisories/GHSA-6h69-j26q-v29m)<br><em>(No CVE listed)</em> | **Synaplan**<br>Server-side request forgery (SSRF)<br>**CVSS 5.0 · Moderate** &nbsp; <sub>CWE-918</sub><br>Synaform could fetch a user-supplied URL from the server and return the page text. |
+| [GHSA-98xv-pw56-x8xj](https://github.com/Paca-AI/paca/security/advisories/GHSA-98xv-pw56-x8xj)<br><em>(No CVE listed)</em> | **Paca**<br>Missing role check<br>**CVSS 4.3 · Moderate** &nbsp; <sub>CWE-862</sub><br>Signed-in users could read global agent settings and system prompts. |
+| [GHSA-qf7w-x538-3669](https://github.com/Team-Commonly/commonly/security/advisories/GHSA-qf7w-x538-3669)<br><em>(No CVE listed)</em> | **Commonly**<br>Missing authorization<br>**CVSS 4.3 · Moderate** &nbsp; <sub>CWE-862</sub><br>Public activity exposed the names and IDs of other users’ private pods. |
+| [GHSA-xpx6-45gw-wpvj](https://github.com/markrai/scrumboy/security/advisories/GHSA-xpx6-45gw-wpvj)<br><em>(No CVE listed)</em> | **ScrumBoy**<br>Cross-board authorization bypass (IDOR)<br>**CVSS 5.3 · Moderate** &nbsp; <sub>CWE-639</sub><br>Users of a temporary board could delete tags on another board. |
+| [GHSA-ccc7-vc5r-qp79](https://github.com/nilsteampassnet/TeamPass/security/advisories/GHSA-ccc7-vc5r-qp79)<br><em>(No CVE listed)</em> | **TeamPass**<br>Insecure direct object reference (IDOR)<br>**CVSS 4.3 · Moderate** &nbsp; <sub>CWE-639</sub><br>Users could change password rotation settings on restricted items. Independently reported by Aditay Kumar and me. |
 
 </details>
 
