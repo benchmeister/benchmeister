@@ -3,7 +3,7 @@
 </p>
 
 <p align="center">
-  <a href="#published-cves"><img width="32%" src="assets/cves.svg" alt="5 published CVEs"></a>
+  <a href="#published-cves"><img width="32%" src="assets/cves.svg" alt="7 published CVEs"></a>
   <a href="#more-github-advisories"><img width="32%" src="assets/ghsas.svg" alt="11 more GitHub advisories"></a>
   <a href="https://www.linkedin.com/in/weifengchua/"><img width="32%" src="assets/linkedin.svg" alt="Connect on LinkedIn"></a>
 </p>
@@ -20,15 +20,17 @@
 </p>
 
 <p align="center">
-  <img width="92%" src="assets/terminal.svg" alt="Terminal summary for benchmeister. 16 public findings across 12 projects, including 5 CVEs and 11 additional GHSAs.">
+  <img width="92%" src="assets/terminal.svg" alt="Terminal summary for benchmeister. 18 public findings across 13 projects, including 7 CVEs and 11 additional GHSAs.">
 </p>
 
 ## Published CVEs
 
-<sub>CVSS v3.1 base scores, severity labels and CWE IDs in both tables come from the linked GitHub advisories.</sub>
+<sub>CVSS v3.1 base scores, severity labels and CWE IDs come from the linked GitHub advisories or published CVE records.</sub>
 
 | Public record | Project, vulnerability & impact |
 | :--- | :--- |
+| **[CVE-2026-147284](https://github.com/CVEProject/cvelistV5/blob/main/cves/2026/147xxx/CVE-2026-147284.json)**<br>[GHSA-2hgc-rp3m-8h4x](https://github.com/Worklenz/worklenz/security/advisories/GHSA-2hgc-rp3m-8h4x) · [GHSA-fmxh-4fr5-fpmw](https://github.com/Worklenz/worklenz/security/advisories/GHSA-fmxh-4fr5-fpmw) | **Worklenz**<br>Missing project authorization in task-template imports<br>**CVSS 4.3 · Moderate** &nbsp; <sub>CWE-639</sub><br>Signed-in users could add tasks to projects they could not access. Fixed in v3.4.3. |
+| **[CVE-2026-147283](https://github.com/CVEProject/cvelistV5/blob/main/cves/2026/147xxx/CVE-2026-147283.json)**<br>[GHSA-pg75-fvgr-6p9j](https://github.com/Worklenz/worklenz/security/advisories/GHSA-pg75-fvgr-6p9j) | **Worklenz**<br>Missing project authorization in the imports API<br>**CVSS 8.1 · High** &nbsp; <sub>CWE-639</sub><br>Signed-in users could delete projects they could not access. Fixed in v3.4.3. |
 | **[CVE-2026-141307](https://nvd.nist.gov/vuln/detail/CVE-2026-141307)**<br>[GHSA-269m-hc43-wpqm](https://github.com/beenuar/AiSOC/security/advisories/GHSA-269m-hc43-wpqm) | **AiSOC**<br>Cross-tenant authorization bypass (IDOR)<br>**CVSS 6.5 · Moderate** &nbsp; <sub>CWE-639</sub><br>Rule previews exposed another tenant’s detection rules. |
 | **[CVE-2026-140427](https://nvd.nist.gov/vuln/detail/CVE-2026-140427)**<br>[GHSA-jf6c-f6mj-wcp8](https://github.com/durable-workflow/workflow/security/advisories/GHSA-jf6c-f6mj-wcp8) | **Durable Workflow**<br>Missing task ownership check<br>**CVSS 7.1 · High** &nbsp; <sub>CWE-639</sub><br>Callers could complete, fail or renew tasks leased to another worker. |
 | **[CVE-2026-136914](https://nvd.nist.gov/vuln/detail/CVE-2026-136914)**<br>[GHSA-2pm7-cp9g-6358](https://github.com/juggleim/im-server/security/advisories/GHSA-2pm7-cp9g-6358) | **JuggleIM**<br>Missing group authorization<br>**CVSS 6.5 · Moderate** &nbsp; <sub>CWE-862</sub><br>Users could remove group members without permission. |
