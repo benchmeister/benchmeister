@@ -4,7 +4,7 @@
 
 <p align="center">
   <a href="#published-cves"><img width="32%" src="assets/cves.svg" alt="7 published CVEs"></a>
-  <a href="#more-github-advisories"><img width="32%" src="assets/ghsas.svg" alt="11 more GitHub advisories"></a>
+  <a href="#more-github-advisories"><img width="32%" src="assets/ghsas.svg" alt="13 more GitHub advisories"></a>
   <a href="https://www.linkedin.com/in/weifengchua/"><img width="32%" src="assets/linkedin.svg" alt="Connect on LinkedIn"></a>
 </p>
 
@@ -20,7 +20,7 @@
 </p>
 
 <p align="center">
-  <img width="92%" src="assets/terminal.svg" alt="Terminal summary for benchmeister. 18 public findings across 13 projects, including 7 CVEs and 11 additional GHSAs.">
+  <img width="92%" src="assets/terminal.svg" alt="Terminal summary for benchmeister. 20 public findings across 15 projects, including 7 CVEs and 13 additional GHSAs.">
 </p>
 
 ## Published CVEs
@@ -40,12 +40,14 @@
 ## More GitHub advisories
 
 <details>
-<summary><strong>View 11 additional findings</strong></summary>
+<summary><strong>View 13 additional findings</strong></summary>
 
-<sub>“CVE pending” means I’m tracking whether a CVE is assigned. Submission and review of a CVE request are unconfirmed.</sub>
+<sub>“CVE pending · maintainer requested” means the maintainer confirmed a request but no CVE ID is public yet. Plain “CVE pending” means I’m tracking assignment; a request is unconfirmed.</sub>
 
 | Public record | Project, vulnerability & impact |
 | :--- | :--- |
+| [GHSA-qf67-3jm6-mqvv](https://github.com/prest/prest/security/advisories/GHSA-qf67-3jm6-mqvv)<br><em>(CVE pending · maintainer requested)</em> | **pREST**<br>Missing field-level authorization<br>**CVSS 4.3 · Moderate** &nbsp; <sub>CWE-639</sub><br>Table metadata could expose column names hidden by field permissions. Fixed in v2.8.0. |
+| [GHSA-chj8-j5fv-r3r5](https://github.com/rusq/slackdump/security/advisories/GHSA-chj8-j5fv-r3r5)<br><em>(CVE pending · maintainer requested)</em> | **Slackdump**<br>Path traversal<br>**CVSS 5.3 · Moderate** &nbsp; <sub>CWE-22</sub><br>The viewer could disclose channel metadata from a separate Slackdump archive. Fixed in v4.6.0. |
 | [GHSA-64hq-pv86-x9vj](https://github.com/ErugoOSS/Erugo/security/advisories/GHSA-64hq-pv86-x9vj)<br><em>(CVE pending)</em><br><sub>Finder · shared credit</sub> | **Erugo**<br>Email verification bypass<br>**CVSS 4.8 · Moderate** &nbsp; <sub>CWE-287</sub><br>New users could bypass email verification during registration. |
 | [GHSA-mc89-m476-2cgx](https://github.com/ErugoOSS/Erugo/security/advisories/GHSA-mc89-m476-2cgx)<br><em>(CVE pending)</em><br><sub>Finder · shared credit</sub> | **Erugo**<br>Missing authorization and credential exposure<br>**CVSS 6.5 · Moderate** &nbsp; <sub>CWE-862 · CWE-522</sub><br>Signed-in users, including reverse-share guests, could read system settings and the SMTP password. |
 | [GHSA-gp3h-2wx6-9ccw](https://github.com/wizarrrr/wizarr/security/advisories/GHSA-gp3h-2wx6-9ccw)<br><em>(CVE pending)</em><br><sub>Finder · shared credit</sub> | **Wizarr**<br>Invitation validation bypass<br>**CVSS 6.4 · Moderate** &nbsp; <sub>CWE-639 · CWE-841</sub><br>The password step for mixed Plex invitations accepted used or expired invitations. |
