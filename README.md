@@ -3,8 +3,8 @@
 </p>
 
 <p align="center">
-  <a href="#published-cves"><img width="32%" src="assets/cves.svg" alt="7 published CVEs"></a>
-  <a href="#more-github-advisories"><img width="32%" src="assets/ghsas.svg" alt="13 more GitHub advisories"></a>
+  <a href="#published-cves"><img width="32%" src="assets/cves.svg" alt="10 published CVEs"></a>
+  <a href="#more-github-advisories"><img width="32%" src="assets/ghsas.svg" alt="12 more GitHub advisories"></a>
   <a href="https://www.linkedin.com/in/weifengchua/"><img width="32%" src="assets/linkedin.svg" alt="Connect on LinkedIn"></a>
 </p>
 
@@ -20,7 +20,7 @@
 </p>
 
 <p align="center">
-  <img width="92%" src="assets/terminal.svg" alt="Terminal summary for benchmeister. 20 public findings across 15 projects, including 7 CVEs and 13 additional GHSAs.">
+  <img width="92%" src="assets/terminal.svg" alt="Terminal summary for benchmeister. 22 public findings across 17 projects, including 10 CVEs and 12 additional GHSAs.">
 </p>
 
 ## Published CVEs
@@ -29,6 +29,9 @@
 
 | Public record | Project, vulnerability & impact |
 | :--- | :--- |
+| **[CVE-2026-156185](https://github.com/CVEProject/cvelistV5/blob/main/cves/2026/156xxx/CVE-2026-156185.json)**<br>[GHSA-xjvx-93vh-xqhp](https://github.com/voidauth/voidauth/security/advisories/GHSA-xjvx-93vh-xqhp) | **VoidAuth**<br>Account enumeration / information disclosure<br>**CVSS 5.3 · Moderate** &nbsp; <sub>CWE-204</sub><br>Account information could be disclosed. Fixed in v1.19.4. |
+| **[CVE-2026-156184](https://github.com/CVEProject/cvelistV5/blob/main/cves/2026/156xxx/CVE-2026-156184.json)**<br>[GHSA-m93w-76h8-p2m2](https://github.com/Zipstack/unstract/security/advisories/GHSA-m93w-76h8-p2m2) | **Unstract**<br>Broken authentication / default credentials<br>**CVSS 7.5 · High** &nbsp; <sub>CWE-1392</sub><br>Cross-tenant data exposure. Fixed in v0.207.0. |
+| **[CVE-2026-152630](https://github.com/CVEProject/cvelistV5/blob/main/cves/2026/152xxx/CVE-2026-152630.json)**<br>[GHSA-gp3h-2wx6-9ccw](https://github.com/wizarrrr/wizarr/security/advisories/GHSA-gp3h-2wx6-9ccw)<br><sub>Finder · shared credit</sub> | **Wizarr**<br>Invitation authorization bypass<br>**CVSS 4.3 · Moderate** &nbsp; <sub>CWE-863</sub><br>Invitation authorization could be bypassed. |
 | **[CVE-2026-147284](https://github.com/CVEProject/cvelistV5/blob/main/cves/2026/147xxx/CVE-2026-147284.json)**<br>[GHSA-2hgc-rp3m-8h4x](https://github.com/Worklenz/worklenz/security/advisories/GHSA-2hgc-rp3m-8h4x) · [GHSA-fmxh-4fr5-fpmw](https://github.com/Worklenz/worklenz/security/advisories/GHSA-fmxh-4fr5-fpmw) | **Worklenz**<br>Missing project authorization in task-template imports<br>**CVSS 4.3 · Moderate** &nbsp; <sub>CWE-639</sub><br>Signed-in users could add tasks to projects they could not access. Fixed in v3.4.3. |
 | **[CVE-2026-147283](https://github.com/CVEProject/cvelistV5/blob/main/cves/2026/147xxx/CVE-2026-147283.json)**<br>[GHSA-pg75-fvgr-6p9j](https://github.com/Worklenz/worklenz/security/advisories/GHSA-pg75-fvgr-6p9j) | **Worklenz**<br>Missing project authorization in the imports API<br>**CVSS 8.1 · High** &nbsp; <sub>CWE-639</sub><br>Signed-in users could delete projects they could not access. Fixed in v3.4.3. |
 | **[CVE-2026-141307](https://nvd.nist.gov/vuln/detail/CVE-2026-141307)**<br>[GHSA-269m-hc43-wpqm](https://github.com/beenuar/AiSOC/security/advisories/GHSA-269m-hc43-wpqm) | **AiSOC**<br>Cross-tenant authorization bypass (IDOR)<br>**CVSS 6.5 · Moderate** &nbsp; <sub>CWE-639</sub><br>Rule previews exposed another tenant’s detection rules. |
@@ -40,7 +43,7 @@
 ## More GitHub advisories
 
 <details>
-<summary><strong>View 13 additional findings</strong></summary>
+<summary><strong>View 12 additional findings</strong></summary>
 
 <sub>“CVE pending · maintainer requested” means the maintainer confirmed a request but no CVE ID is public yet. Plain “CVE pending” means I’m tracking assignment; a request is unconfirmed.</sub>
 
@@ -50,7 +53,6 @@
 | [GHSA-chj8-j5fv-r3r5](https://github.com/rusq/slackdump/security/advisories/GHSA-chj8-j5fv-r3r5)<br><em>(CVE pending · maintainer requested)</em> | **Slackdump**<br>Path traversal<br>**CVSS 5.3 · Moderate** &nbsp; <sub>CWE-22</sub><br>The viewer could disclose channel metadata from a separate Slackdump archive. Fixed in v4.6.0. |
 | [GHSA-64hq-pv86-x9vj](https://github.com/ErugoOSS/Erugo/security/advisories/GHSA-64hq-pv86-x9vj)<br><em>(CVE pending)</em><br><sub>Finder · shared credit</sub> | **Erugo**<br>Email verification bypass<br>**CVSS 4.8 · Moderate** &nbsp; <sub>CWE-287</sub><br>New users could bypass email verification during registration. |
 | [GHSA-mc89-m476-2cgx](https://github.com/ErugoOSS/Erugo/security/advisories/GHSA-mc89-m476-2cgx)<br><em>(CVE pending)</em><br><sub>Finder · shared credit</sub> | **Erugo**<br>Missing authorization and credential exposure<br>**CVSS 6.5 · Moderate** &nbsp; <sub>CWE-862 · CWE-522</sub><br>Signed-in users, including reverse-share guests, could read system settings and the SMTP password. |
-| [GHSA-gp3h-2wx6-9ccw](https://github.com/wizarrrr/wizarr/security/advisories/GHSA-gp3h-2wx6-9ccw)<br><em>(CVE pending)</em><br><sub>Finder · shared credit</sub> | **Wizarr**<br>Invitation validation bypass<br>**CVSS 6.4 · Moderate** &nbsp; <sub>CWE-639 · CWE-841</sub><br>The password step for mixed Plex invitations accepted used or expired invitations. |
 | [GHSA-v3j3-6669-26hg](https://github.com/durable-workflow/workflow/security/advisories/GHSA-v3j3-6669-26hg)<br><em>(CVE pending)</em> | **Durable Workflow**<br>Cross-namespace authorization bypass<br>**CVSS 9.6 · Critical** &nbsp; <sub>CWE-639</sub><br>Embedded webhooks could access workflow state outside their configured namespace. |
 | [GHSA-vq5w-97vx-4gj3](https://github.com/tx7do/go-wind-admin/security/advisories/GHSA-vq5w-97vx-4gj3)<br><em>(CVE pending)</em> | **go-wind-admin**<br>Denial of service via memory exhaustion<br>**CVSS 7.5 · High**<br>Oversized requests could exhaust server memory without authentication. |
 | [GHSA-r3vr-qg8v-9255](https://github.com/danielbrendel/hortusfox-web/security/advisories/GHSA-r3vr-qg8v-9255)<br><em>(CVE pending)</em> | **HortusFox**<br>Path traversal<br>**CVSS 6.5 · Moderate** &nbsp; <sub>CWE-22</sub><br>Cloning a plant could expose local files through a crafted photo path. |
