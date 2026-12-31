@@ -3,7 +3,7 @@
 </p>
 
 <p align="center">
-  <a href="#published-cves"><img width="32%" src="assets/cves.svg" alt="15 published CVEs"></a>
+  <a href="#published-cves"><img width="32%" src="assets/cves.svg" alt="16 published CVEs"></a>
   <a href="#more-github-advisories"><img width="32%" src="assets/ghsas.svg" alt="12 more GitHub advisories"></a>
   <a href="https://www.linkedin.com/in/weifengchua/"><img width="32%" src="assets/linkedin.svg" alt="Connect on LinkedIn"></a>
 </p>
@@ -20,7 +20,7 @@
 </p>
 
 <p align="center">
-  <img width="92%" src="assets/terminal.svg" alt="Terminal summary for benchmeister. 27 public findings across 20 projects, including 15 CVEs and 12 additional GHSAs.">
+  <img width="92%" src="assets/terminal.svg" alt="Terminal summary for benchmeister. 28 public findings across 21 projects, including 16 CVEs and 12 additional GHSAs.">
 </p>
 
 ## Published CVEs
@@ -29,6 +29,7 @@
 
 | Public record | Project, vulnerability & impact |
 | :--- | :--- |
+| **[CVE-2026-162587](https://github.com/CVEProject/cvelistV5/blob/main/cves/2026/162xxx/CVE-2026-162587.json)**<br>[GHSA-673g-22mh-gfq6](https://github.com/cortexkit/magic-context/security/advisories/GHSA-673g-22mh-gfq6) | **Magic Context**<br>Broken access control<br>**CVSS 3.3 · Low** &nbsp; <sub>CWE-639</sub><br>Authorization bypass. Affected versions 0.33.0–before 0.49.166. |
 | **[CVE-2026-160962](https://github.com/CVEProject/cvelistV5/blob/main/cves/2026/160xxx/CVE-2026-160962.json)**<br>[GHSA-r3vw-vj4h-3g5r](https://github.com/LiveHelperChat/livehelperchat/security/advisories/GHSA-r3vw-vj4h-3g5r) | **LiveHelperChat**<br>Broken access control<br>**CVSS 5.4 · Moderate** &nbsp; <sub>CWE-639</sub><br>Unauthorized access to chat-related data. Fixed in v5.09v. |
 | **[CVE-2026-160961](https://github.com/CVEProject/cvelistV5/blob/main/cves/2026/160xxx/CVE-2026-160961.json)**<br>[GHSA-v9c3-9xcf-mrxg](https://github.com/LiveHelperChat/livehelperchat/security/advisories/GHSA-v9c3-9xcf-mrxg) | **LiveHelperChat**<br>Broken access control<br>**CVSS 4.3 · Moderate** &nbsp; <sub>CWE-639</sub><br>Unauthorized access to message-related data. Fixed in v5.09v. |
 | **[CVE-2026-160960](https://github.com/CVEProject/cvelistV5/blob/main/cves/2026/160xxx/CVE-2026-160960.json)**<br>[GHSA-45qh-qx68-8g6j](https://github.com/hydropix/TranslateBooksWithLLMs/security/advisories/GHSA-45qh-qx68-8g6j) | **TranslateBooksWithLLMs**<br>Path traversal<br>**CVSS 9.1 · Critical** &nbsp; <sub>CWE-22</sub><br>Unauthorized file operations. Fixed in v1.8.2. |
