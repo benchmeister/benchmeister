@@ -4,7 +4,7 @@
 
 <p align="center">
   <a href="#published-cves"><img width="32%" src="assets/cves.svg" alt="16 published CVEs"></a>
-  <a href="#more-github-advisories"><img width="32%" src="assets/ghsas.svg" alt="12 more GitHub advisories"></a>
+  <a href="#more-github-advisories"><img width="32%" src="assets/ghsas.svg" alt="27 more GitHub advisories"></a>
   <a href="https://www.linkedin.com/in/weifengchua/"><img width="32%" src="assets/linkedin.svg" alt="Connect on LinkedIn"></a>
 </p>
 
@@ -20,7 +20,7 @@
 </p>
 
 <p align="center">
-  <img width="92%" src="assets/terminal.svg" alt="Terminal summary for benchmeister. 28 public findings across 21 projects, including 16 CVEs and 12 additional GHSAs.">
+  <img width="92%" src="assets/terminal.svg" alt="Terminal summary for benchmeister. 43 public findings across 29 projects, including 16 CVEs and 27 additional GHSAs.">
 </p>
 
 ## Published CVEs
@@ -49,24 +49,39 @@
 ## More GitHub advisories
 
 <details>
-<summary><strong>View 12 additional findings</strong></summary>
+<summary><strong>View 27 additional findings</strong></summary>
 
 <sub>“CVE pending · maintainer requested” means the maintainer confirmed a request but no CVE ID is public yet. Plain “CVE pending” means I’m tracking assignment; a request is unconfirmed.</sub>
 
 | Public record | Project, vulnerability & impact |
 | :--- | :--- |
+| [GHSA-fw7v-p7mp-qgvw](https://github.com/SolidInvoice/SolidInvoice/security/advisories/GHSA-fw7v-p7mp-qgvw)<br><em>(CVE pending)</em> | **SolidInvoice**<br>SQL injection<br>**CVSS 5.4 · Moderate** &nbsp; <sub>CWE-89</sub><br>Users could inject SQL through an unrestricted sorting parameter. Fixed in v3.2.0. |
+| [GHSA-5fvh-8gjg-96c4](https://github.com/ever-co/gauzy/security/advisories/GHSA-5fvh-8gjg-96c4)<br><em>(CVE pending)</em> | **Gauzy**<br>Missing authorization<br>**CVSS 4.3 · Moderate** &nbsp; <sub>CWE-862</sub><br>Users could create public links to records they were not allowed to read. Fixed in v111.355.8. |
+| [GHSA-8mw7-g6q4-mc6w](https://github.com/ever-co/gauzy/security/advisories/GHSA-8mw7-g6q4-mc6w)<br><em>(CVE pending)</em> | **Gauzy**<br>Missing authorization<br>**CVSS 6.5 · Moderate** &nbsp; <sub>CWE-639</sub><br>Any tenant member could read the entire organization contact book. Fixed in v111.348.2. |
+| [GHSA-vf26-m6cf-r26j](https://github.com/ever-co/gauzy/security/advisories/GHSA-vf26-m6cf-r26j)<br><em>(CVE pending)</em> | **Gauzy**<br>Missing authorization<br>**CVSS 6.5 · Moderate** &nbsp; <sub>CWE-862</sub><br>Any tenant member could read interviewer notes and ratings for every candidate. Fixed in v111.348.2. |
+| [GHSA-r7xm-h69f-q6f6](https://github.com/FuzzyGrim/Yamtrack/security/advisories/GHSA-r7xm-h69f-q6f6)<br><em>(CVE pending)</em><br><sub>Analyst · shared credit</sub> | **Yamtrack**<br>Insecure direct object reference (IDOR)<br>**CVSS 5.4 · Moderate** &nbsp; <sub>CWE-863</sub><br>Users could delete other users’ import schedules. Fixed in v0.27.0. |
+| [GHSA-wvmq-q3mm-fxpc](https://github.com/arnegiacomo/fugleramme/security/advisories/GHSA-wvmq-q3mm-fxpc)<br><em>(CVE pending · maintainer requested)</em> | **Fugleramme**<br>Server-side request forgery (SSRF)<br>**CVSS 3.1 · Low** &nbsp; <sub>CWE-918</sub><br>The server could send the stored BirdNET-Go password to a caller-chosen address. Fixed in v1.2.0. |
+| [GHSA-mpx7-54xq-v9j3](https://github.com/synzen/MonitoRSS/security/advisories/GHSA-mpx7-54xq-v9j3)<br><em>(CVE pending)</em> | **MonitoRSS**<br>Missing authentication<br>**CVSS 6.5 · Moderate** &nbsp; <sub>CWE-306</sub><br>Callers who could reach an internal service could read delivery logs and counts for any feed. Fixed in v7.5.3 and v8.0.0-rc.3. |
+| [GHSA-vc6j-q34v-727f](https://github.com/synzen/MonitoRSS/security/advisories/GHSA-vc6j-q34v-727f)<br><em>(CVE pending)</em> | **MonitoRSS**<br>Server-side request forgery (SSRF)<br>**CVSS 7.7 · High** &nbsp; <sub>CWE-918</sub><br>Feed previews and URL validation could access private network addresses. Fixed in v8.0.0-rc.2 for the 8.0 branch. |
+| [GHSA-xpjm-jfr7-8w5r](https://github.com/synzen/MonitoRSS/security/advisories/GHSA-xpjm-jfr7-8w5r)<br><em>(CVE pending)</em> | **MonitoRSS**<br>Server-side request forgery (SSRF)<br>**CVSS 7.7 · High** &nbsp; <sub>CWE-918</sub><br>Article previews could fetch and return content from internal addresses. Fixed in v8.0.0-rc.2 for the 8.0 branch. |
+| [GHSA-6j2h-6cm5-2h32](https://github.com/ludwig-ai/ludwig/security/advisories/GHSA-6j2h-6cm5-2h32)<br><em>(CVE pending · maintainer requested)</em> | **Ludwig**<br>Uncontrolled resource consumption<br>**CVSS 7.5 · High** &nbsp; <sub>CWE-400</sub><br>Small prediction requests could exhaust time and memory on the prediction server. Fixed in v0.18.3. |
+| [GHSA-8v3v-cjch-4c85](https://github.com/ludwig-ai/ludwig/security/advisories/GHSA-8v3v-cjch-4c85)<br><em>(CVE pending · maintainer requested)</em> | **Ludwig**<br>Path traversal / server-side request forgery<br>**CVSS 5.8 · Moderate** &nbsp; <sub>CWE-22</sub><br>Prediction requests could make the server read local files or fetch caller-supplied URLs. Fixed in v0.18.3. |
+| [GHSA-r4f5-wv48-76ff](https://github.com/ludwig-ai/ludwig/security/advisories/GHSA-r4f5-wv48-76ff)<br><em>(CVE pending · maintainer requested)</em> | **Ludwig**<br>Uncontrolled resource consumption<br>**CVSS 7.5 · High** &nbsp; <sub>CWE-400</sub><br>Prediction batches could consume excessive time or memory in the KServe adapter. Fixed in v0.18.3. |
+| [GHSA-85hp-fmf7-vf6v](https://github.com/chrisvel/tududi/security/advisories/GHSA-85hp-fmf7-vf6v)<br><em>(CVE pending · maintainer requested)</em> | **Tududi**<br>Information disclosure<br>**CVSS 5.3 · Moderate** &nbsp; <sub>CWE-200 · CWE-209</sub><br>Unauthenticated callers could read internal database state and raw database errors. Fixed in v2.1.8. |
+| [GHSA-hq2w-84rj-6x23](https://github.com/mrifqidaffaaditya/WA-AKG/security/advisories/GHSA-hq2w-84rj-6x23)<br><em>(CVE pending · maintainer requested)</em> | **WA-AKG**<br>Missing ownership check<br>**CVSS 7.6 · High** &nbsp; <sub>CWE-639</sub><br>Users could read, modify and delete other users’ broadcast templates. Fixed in v1.8.0. |
+| [GHSA-5x5x-46v3-rxw8](https://github.com/danielbrendel/hortusfox-web/security/advisories/GHSA-5x5x-46v3-rxw8)<br><em>(CVE pending · maintainer requested)</em> | **HortusFox**<br>Path traversal<br>**CVSS 8.1 · High** &nbsp; <sub>CWE-22</sub><br>Ordinary users could delete arbitrary files by changing and then removing a plant photo. Fixed in v6.5. |
 | [GHSA-qf67-3jm6-mqvv](https://github.com/prest/prest/security/advisories/GHSA-qf67-3jm6-mqvv)<br><em>(CVE pending · maintainer requested)</em> | **pREST**<br>Missing field-level authorization<br>**CVSS 4.3 · Moderate** &nbsp; <sub>CWE-639</sub><br>Table metadata could expose column names hidden by field permissions. Fixed in v2.8.0. |
 | [GHSA-chj8-j5fv-r3r5](https://github.com/rusq/slackdump/security/advisories/GHSA-chj8-j5fv-r3r5)<br><em>(CVE pending · maintainer requested)</em> | **Slackdump**<br>Path traversal<br>**CVSS 5.3 · Moderate** &nbsp; <sub>CWE-22</sub><br>The viewer could disclose channel metadata from a separate Slackdump archive. Fixed in v4.6.0. |
 | [GHSA-64hq-pv86-x9vj](https://github.com/ErugoOSS/Erugo/security/advisories/GHSA-64hq-pv86-x9vj)<br><em>(CVE pending)</em><br><sub>Finder · shared credit</sub> | **Erugo**<br>Email verification bypass<br>**CVSS 4.8 · Moderate** &nbsp; <sub>CWE-287</sub><br>New users could bypass email verification during registration. |
 | [GHSA-mc89-m476-2cgx](https://github.com/ErugoOSS/Erugo/security/advisories/GHSA-mc89-m476-2cgx)<br><em>(CVE pending)</em><br><sub>Finder · shared credit</sub> | **Erugo**<br>Missing authorization and credential exposure<br>**CVSS 6.5 · Moderate** &nbsp; <sub>CWE-862 · CWE-522</sub><br>Signed-in users, including reverse-share guests, could read system settings and the SMTP password. |
-| [GHSA-v3j3-6669-26hg](https://github.com/durable-workflow/workflow/security/advisories/GHSA-v3j3-6669-26hg)<br><em>(CVE pending)</em> | **Durable Workflow**<br>Cross-namespace authorization bypass<br>**CVSS 9.6 · Critical** &nbsp; <sub>CWE-639</sub><br>Embedded webhooks could access workflow state outside their configured namespace. |
+| [GHSA-v3j3-6669-26hg](https://github.com/durable-workflow/workflow/security/advisories/GHSA-v3j3-6669-26hg)<br><em>(CVE pending · maintainer requested)</em> | **Durable Workflow**<br>Cross-namespace authorization bypass<br>**CVSS 9.6 · Critical** &nbsp; <sub>CWE-639</sub><br>Embedded webhooks could access workflow state outside their configured namespace. |
 | [GHSA-vq5w-97vx-4gj3](https://github.com/tx7do/go-wind-admin/security/advisories/GHSA-vq5w-97vx-4gj3)<br><em>(CVE pending)</em> | **go-wind-admin**<br>Denial of service via memory exhaustion<br>**CVSS 7.5 · High**<br>Oversized requests could exhaust server memory without authentication. |
-| [GHSA-r3vr-qg8v-9255](https://github.com/danielbrendel/hortusfox-web/security/advisories/GHSA-r3vr-qg8v-9255)<br><em>(CVE pending)</em> | **HortusFox**<br>Path traversal<br>**CVSS 6.5 · Moderate** &nbsp; <sub>CWE-22</sub><br>Cloning a plant could expose local files through a crafted photo path. |
-| [GHSA-6h69-j26q-v29m](https://github.com/metadist/synaplan/security/advisories/GHSA-6h69-j26q-v29m)<br><em>(CVE pending)</em> | **Synaplan**<br>Server-side request forgery (SSRF)<br>**CVSS 5.0 · Moderate** &nbsp; <sub>CWE-918</sub><br>Synaform could fetch a user-supplied URL from the server and return the page text. |
-| [GHSA-98xv-pw56-x8xj](https://github.com/Paca-AI/paca/security/advisories/GHSA-98xv-pw56-x8xj)<br><em>(CVE pending)</em> | **Paca**<br>Missing role check<br>**CVSS 4.3 · Moderate** &nbsp; <sub>CWE-862</sub><br>Signed-in users could read global agent settings and system prompts. |
-| [GHSA-qf7w-x538-3669](https://github.com/Team-Commonly/commonly/security/advisories/GHSA-qf7w-x538-3669)<br><em>(CVE pending)</em> | **Commonly**<br>Missing authorization<br>**CVSS 4.3 · Moderate** &nbsp; <sub>CWE-862</sub><br>Public activity exposed the names and IDs of other users’ private pods. |
-| [GHSA-xpx6-45gw-wpvj](https://github.com/markrai/scrumboy/security/advisories/GHSA-xpx6-45gw-wpvj)<br><em>(CVE pending)</em> | **ScrumBoy**<br>Cross-board authorization bypass (IDOR)<br>**CVSS 5.3 · Moderate** &nbsp; <sub>CWE-639</sub><br>Users of a temporary board could delete tags on another board. |
-| [GHSA-ccc7-vc5r-qp79](https://github.com/nilsteampassnet/TeamPass/security/advisories/GHSA-ccc7-vc5r-qp79)<br><em>(CVE pending)</em> | **TeamPass**<br>Insecure direct object reference (IDOR)<br>**CVSS 4.3 · Moderate** &nbsp; <sub>CWE-639</sub><br>Users could change password rotation settings on restricted items. Independently reported by Aditay Kumar and me. |
+| [GHSA-r3vr-qg8v-9255](https://github.com/danielbrendel/hortusfox-web/security/advisories/GHSA-r3vr-qg8v-9255)<br><em>(CVE pending · maintainer requested)</em> | **HortusFox**<br>Path traversal<br>**CVSS 6.5 · Moderate** &nbsp; <sub>CWE-22</sub><br>Cloning a plant could expose local files through a crafted photo path. |
+| [GHSA-6h69-j26q-v29m](https://github.com/metadist/synaplan/security/advisories/GHSA-6h69-j26q-v29m)<br><em>(CVE pending · maintainer requested)</em> | **Synaplan**<br>Server-side request forgery (SSRF)<br>**CVSS 5.0 · Moderate** &nbsp; <sub>CWE-918</sub><br>Synaform could fetch a user-supplied URL from the server and return the page text. |
+| [GHSA-98xv-pw56-x8xj](https://github.com/Paca-AI/paca/security/advisories/GHSA-98xv-pw56-x8xj)<br><em>(CVE pending · maintainer requested)</em> | **Paca**<br>Missing role check<br>**CVSS 4.3 · Moderate** &nbsp; <sub>CWE-862</sub><br>Signed-in users could read global agent settings and system prompts. |
+| [GHSA-qf7w-x538-3669](https://github.com/Team-Commonly/commonly/security/advisories/GHSA-qf7w-x538-3669)<br><em>(CVE pending · maintainer requested)</em> | **Commonly**<br>Missing authorization<br>**CVSS 4.3 · Moderate** &nbsp; <sub>CWE-862</sub><br>Public activity exposed the names and IDs of other users’ private pods. |
+| [GHSA-xpx6-45gw-wpvj](https://github.com/markrai/scrumboy/security/advisories/GHSA-xpx6-45gw-wpvj)<br><em>(CVE pending · maintainer requested)</em> | **ScrumBoy**<br>Cross-board authorization bypass (IDOR)<br>**CVSS 5.3 · Moderate** &nbsp; <sub>CWE-639</sub><br>Users of a temporary board could delete tags on another board. |
+| [GHSA-ccc7-vc5r-qp79](https://github.com/nilsteampassnet/TeamPass/security/advisories/GHSA-ccc7-vc5r-qp79)<br><em>(CVE pending · maintainer requested)</em> | **TeamPass**<br>Insecure direct object reference (IDOR)<br>**CVSS 4.3 · Moderate** &nbsp; <sub>CWE-639</sub><br>Users could change password rotation settings on restricted items. Independently reported by Aditay Kumar and me. |
 
 </details>
 
