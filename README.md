@@ -13,9 +13,11 @@
   <img src="assets/OSCP.svg" width="139" alt="OffSec OSCP">
   <img src="assets/OSTH.svg" width="139" alt="OffSec OSTH">
   <img src="assets/OSWP.svg" width="139" alt="OffSec OSWP">
+  <img src="assets/OSIR.svg" width="139" alt="OffSec OSIR">
   <br>
   <img src="assets/GCFA.svg" width="127" alt="GIAC GCFA">
   <img src="assets/BSCP.svg" width="174" alt="PortSwigger BSCP">
+  <img src="assets/CRT.svg" width="128" alt="CREST CRT">
   <img src="assets/CPSA.svg" width="139" alt="CREST CPSA">
 </p>
 
