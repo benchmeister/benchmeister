@@ -3,8 +3,8 @@
 </p>
 
 <p align="center">
-  <a href="#published-cves"><img width="32%" src="assets/cves.svg" alt="16 published CVEs"></a>
-  <a href="#more-github-advisories"><img width="32%" src="assets/ghsas.svg" alt="27 more GitHub advisories"></a>
+  <a href="#published-cves"><img width="32%" src="assets/cves.svg" alt="19 published CVEs"></a>
+  <a href="#more-github-advisories"><img width="32%" src="assets/ghsas.svg" alt="24 more GitHub advisories"></a>
   <a href="https://www.linkedin.com/in/weifengchua/"><img width="32%" src="assets/linkedin.svg" alt="Connect on LinkedIn"></a>
 </p>
 
@@ -22,7 +22,7 @@
 </p>
 
 <p align="center">
-  <img width="92%" src="assets/terminal.svg" alt="Terminal summary for benchmeister. 43 public findings across 29 projects, including 16 CVEs and 27 additional GHSAs.">
+  <img width="92%" src="assets/terminal.svg" alt="Terminal summary for benchmeister. 43 public findings across 29 projects, including 19 CVEs and 24 additional GHSAs.">
 </p>
 
 ## Published CVEs
@@ -31,6 +31,9 @@
 
 | Public record | Project, vulnerability & impact |
 | :--- | :--- |
+| **[CVE-2026-163960](https://github.com/CVEProject/cvelistV5/blob/main/cves/2026/163xxx/CVE-2026-163960.json)**<br>[GHSA-xpjm-jfr7-8w5r](https://github.com/synzen/MonitoRSS/security/advisories/GHSA-xpjm-jfr7-8w5r) | **MonitoRSS**<br>Server-side request forgery (SSRF)<br>**CVSS 7.7 · High** &nbsp; <sub>CWE-918</sub><br>Article previews could fetch and return content from internal addresses. Fixed in v8.0.0-rc.2 for the 8.0 branch. |
+| **[CVE-2026-163959](https://github.com/CVEProject/cvelistV5/blob/main/cves/2026/163xxx/CVE-2026-163959.json)**<br>[GHSA-vc6j-q34v-727f](https://github.com/synzen/MonitoRSS/security/advisories/GHSA-vc6j-q34v-727f) | **MonitoRSS**<br>Server-side request forgery (SSRF)<br>**CVSS 7.7 · High** &nbsp; <sub>CWE-918</sub><br>Feed previews and URL validation could access private network addresses. Fixed in v8.0.0-rc.2 for the 8.0 branch. |
+| **[CVE-2026-163958](https://github.com/CVEProject/cvelistV5/blob/main/cves/2026/163xxx/CVE-2026-163958.json)**<br>[GHSA-mpx7-54xq-v9j3](https://github.com/synzen/MonitoRSS/security/advisories/GHSA-mpx7-54xq-v9j3) | **MonitoRSS**<br>Missing authentication<br>**CVSS 6.5 · Moderate** &nbsp; <sub>CWE-306</sub><br>Callers who could reach an internal service could read delivery logs and counts for any feed. Fixed in v7.5.3 and v8.0.0-rc.3. |
 | **[CVE-2026-162587](https://github.com/CVEProject/cvelistV5/blob/main/cves/2026/162xxx/CVE-2026-162587.json)**<br>[GHSA-673g-22mh-gfq6](https://github.com/cortexkit/magic-context/security/advisories/GHSA-673g-22mh-gfq6) | **Magic Context**<br>Broken access control<br>**CVSS 3.3 · Low** &nbsp; <sub>CWE-639</sub><br>Authorization bypass. Affected versions 0.33.0–before 0.49.166. |
 | **[CVE-2026-160962](https://github.com/CVEProject/cvelistV5/blob/main/cves/2026/160xxx/CVE-2026-160962.json)**<br>[GHSA-r3vw-vj4h-3g5r](https://github.com/LiveHelperChat/livehelperchat/security/advisories/GHSA-r3vw-vj4h-3g5r) | **LiveHelperChat**<br>Broken access control<br>**CVSS 5.4 · Moderate** &nbsp; <sub>CWE-639</sub><br>Unauthorized access to chat-related data. Fixed in v5.09v. |
 | **[CVE-2026-160961](https://github.com/CVEProject/cvelistV5/blob/main/cves/2026/160xxx/CVE-2026-160961.json)**<br>[GHSA-v9c3-9xcf-mrxg](https://github.com/LiveHelperChat/livehelperchat/security/advisories/GHSA-v9c3-9xcf-mrxg) | **LiveHelperChat**<br>Broken access control<br>**CVSS 4.3 · Moderate** &nbsp; <sub>CWE-639</sub><br>Unauthorized access to message-related data. Fixed in v5.09v. |
@@ -51,7 +54,7 @@
 ## More GitHub advisories
 
 <details>
-<summary><strong>View 27 additional findings</strong></summary>
+<summary><strong>View 24 additional findings</strong></summary>
 
 <sub>“CVE pending · maintainer requested” means the maintainer confirmed a request but no CVE ID is public yet. Plain “CVE pending” means I’m tracking assignment; a request is unconfirmed.</sub>
 
@@ -63,9 +66,6 @@
 | [GHSA-vf26-m6cf-r26j](https://github.com/ever-co/gauzy/security/advisories/GHSA-vf26-m6cf-r26j)<br><em>(CVE pending)</em> | **Gauzy**<br>Missing authorization<br>**CVSS 6.5 · Moderate** &nbsp; <sub>CWE-862</sub><br>Any tenant member could read interviewer notes and ratings for every candidate. Fixed in v111.348.2. |
 | [GHSA-r7xm-h69f-q6f6](https://github.com/FuzzyGrim/Yamtrack/security/advisories/GHSA-r7xm-h69f-q6f6)<br><em>(CVE pending)</em><br><sub>Analyst · shared credit</sub> | **Yamtrack**<br>Insecure direct object reference (IDOR)<br>**CVSS 5.4 · Moderate** &nbsp; <sub>CWE-863</sub><br>Users could delete other users’ import schedules. Fixed in v0.27.0. |
 | [GHSA-wvmq-q3mm-fxpc](https://github.com/arnegiacomo/fugleramme/security/advisories/GHSA-wvmq-q3mm-fxpc)<br><em>(CVE pending · maintainer requested)</em> | **Fugleramme**<br>Server-side request forgery (SSRF)<br>**CVSS 3.1 · Low** &nbsp; <sub>CWE-918</sub><br>The server could send the stored BirdNET-Go password to a caller-chosen address. Fixed in v1.2.0. |
-| [GHSA-mpx7-54xq-v9j3](https://github.com/synzen/MonitoRSS/security/advisories/GHSA-mpx7-54xq-v9j3)<br><em>(CVE pending)</em> | **MonitoRSS**<br>Missing authentication<br>**CVSS 6.5 · Moderate** &nbsp; <sub>CWE-306</sub><br>Callers who could reach an internal service could read delivery logs and counts for any feed. Fixed in v7.5.3 and v8.0.0-rc.3. |
-| [GHSA-vc6j-q34v-727f](https://github.com/synzen/MonitoRSS/security/advisories/GHSA-vc6j-q34v-727f)<br><em>(CVE pending)</em> | **MonitoRSS**<br>Server-side request forgery (SSRF)<br>**CVSS 7.7 · High** &nbsp; <sub>CWE-918</sub><br>Feed previews and URL validation could access private network addresses. Fixed in v8.0.0-rc.2 for the 8.0 branch. |
-| [GHSA-xpjm-jfr7-8w5r](https://github.com/synzen/MonitoRSS/security/advisories/GHSA-xpjm-jfr7-8w5r)<br><em>(CVE pending)</em> | **MonitoRSS**<br>Server-side request forgery (SSRF)<br>**CVSS 7.7 · High** &nbsp; <sub>CWE-918</sub><br>Article previews could fetch and return content from internal addresses. Fixed in v8.0.0-rc.2 for the 8.0 branch. |
 | [GHSA-6j2h-6cm5-2h32](https://github.com/ludwig-ai/ludwig/security/advisories/GHSA-6j2h-6cm5-2h32)<br><em>(CVE pending · maintainer requested)</em> | **Ludwig**<br>Uncontrolled resource consumption<br>**CVSS 7.5 · High** &nbsp; <sub>CWE-400</sub><br>Small prediction requests could exhaust time and memory on the prediction server. Fixed in v0.18.3. |
 | [GHSA-8v3v-cjch-4c85](https://github.com/ludwig-ai/ludwig/security/advisories/GHSA-8v3v-cjch-4c85)<br><em>(CVE pending · maintainer requested)</em> | **Ludwig**<br>Path traversal / server-side request forgery<br>**CVSS 5.8 · Moderate** &nbsp; <sub>CWE-22</sub><br>Prediction requests could make the server read local files or fetch caller-supplied URLs. Fixed in v0.18.3. |
 | [GHSA-r4f5-wv48-76ff](https://github.com/ludwig-ai/ludwig/security/advisories/GHSA-r4f5-wv48-76ff)<br><em>(CVE pending · maintainer requested)</em> | **Ludwig**<br>Uncontrolled resource consumption<br>**CVSS 7.5 · High** &nbsp; <sub>CWE-400</sub><br>Prediction batches could consume excessive time or memory in the KServe adapter. Fixed in v0.18.3. |
