@@ -4,7 +4,7 @@
 
 <p align="center">
   <a href="#published-cves"><img width="32%" src="assets/cves.svg" alt="19 published CVEs"></a>
-  <a href="#more-github-advisories"><img width="32%" src="assets/ghsas.svg" alt="24 more GitHub advisories"></a>
+  <a href="#more-github-advisories"><img width="32%" src="assets/ghsas.svg" alt="26 more GitHub advisories"></a>
   <a href="https://www.linkedin.com/in/weifengchua/"><img width="32%" src="assets/linkedin.svg" alt="Connect on LinkedIn"></a>
 </p>
 
@@ -22,7 +22,7 @@
 </p>
 
 <p align="center">
-  <img width="92%" src="assets/terminal.svg" alt="Terminal summary for benchmeister. 43 public findings across 29 projects, including 19 CVEs and 24 additional GHSAs.">
+  <img width="92%" src="assets/terminal.svg" alt="Terminal summary for benchmeister. 45 public findings across 30 projects, including 19 CVEs and 26 additional GHSAs.">
 </p>
 
 ## Published CVEs
@@ -54,12 +54,14 @@
 ## More GitHub advisories
 
 <details>
-<summary><strong>View 24 additional findings</strong></summary>
+<summary><strong>View 26 additional findings</strong></summary>
 
 <sub>“CVE pending · maintainer requested” means the maintainer confirmed a request but no CVE ID is public yet. Plain “CVE pending” means I’m tracking assignment; a request is unconfirmed.</sub>
 
 | Public record | Project, vulnerability & impact |
 | :--- | :--- |
+| [GHSA-cp3g-47vp-8mpr](https://github.com/pixlcore/xyops/security/advisories/GHSA-cp3g-47vp-8mpr)<br><em>(CVE pending · maintainer requested)</em> | **xyOps**<br>Missing ownership check<br>**CVSS 8.3 · High** &nbsp; <sub>CWE-639</sub><br>Any signed-in user could overwrite other users’ account records. Fixed in v1.1.21. |
+| [GHSA-4c4v-wgjc-6746](https://github.com/pixlcore/xyops/security/advisories/GHSA-4c4v-wgjc-6746)<br><em>(CVE pending · maintainer requested)</em> | **xyOps**<br>Path traversal<br>**CVSS 7.1 · High** &nbsp; <sub>CWE-73</sub><br>Users who could create or edit buckets could delete arbitrary storage records through bucket file entries. Fixed in v1.1.21. |
 | [GHSA-fw7v-p7mp-qgvw](https://github.com/SolidInvoice/SolidInvoice/security/advisories/GHSA-fw7v-p7mp-qgvw)<br><em>(CVE pending)</em> | **SolidInvoice**<br>SQL injection<br>**CVSS 5.4 · Moderate** &nbsp; <sub>CWE-89</sub><br>Users could inject SQL through an unrestricted sorting parameter. Fixed in v3.2.0. |
 | [GHSA-5fvh-8gjg-96c4](https://github.com/ever-co/gauzy/security/advisories/GHSA-5fvh-8gjg-96c4)<br><em>(CVE pending)</em> | **Gauzy**<br>Missing authorization<br>**CVSS 4.3 · Moderate** &nbsp; <sub>CWE-862</sub><br>Users could create public links to records they were not allowed to read. Fixed in v111.355.8. |
 | [GHSA-8mw7-g6q4-mc6w](https://github.com/ever-co/gauzy/security/advisories/GHSA-8mw7-g6q4-mc6w)<br><em>(CVE pending)</em> | **Gauzy**<br>Missing authorization<br>**CVSS 6.5 · Moderate** &nbsp; <sub>CWE-639</sub><br>Any tenant member could read the entire organization contact book. Fixed in v111.348.2. |
